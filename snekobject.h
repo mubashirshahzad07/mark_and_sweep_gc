@@ -6,7 +6,7 @@ typedef struct SnekObject snek_object_t;
 
 typedef struct {
     size_t size;
-    snek_object_t **elements;
+    snek_object_t** elements;
 } snek_array_t;
 
 typedef struct {
@@ -34,4 +34,5 @@ typedef union SnekObjectData {
 typedef struct SnekObject {
     snek_object_kind_t kind;
     snek_object_data_t data;
+    bool is_marked;
 } snek_object_t;
